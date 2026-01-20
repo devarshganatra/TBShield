@@ -1,0 +1,18 @@
+# Ignore datasets (big / sensitive)
+datasets/
+datasets/**
+
+# Optionally ignore results (if they are large/generated)
+#results/
+#results/**
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
