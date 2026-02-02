@@ -1,18 +1,15 @@
-# Ignore datasets (big / sensitive)
-datasets/
-datasets/**
-
-# Optionally ignore results (if they are large/generated)
-#results/
-#results/**
-
-# Python cache
+# Python
+venv/
+myenvy/
 __pycache__/
 *.pyc
 
-# VSCode
-.vscode/
+# Datasets (generated / large)
+datasets/
 
-# OS files
+# Results
+results/*.csv
+results/*.png
+
+# OS
 .DS_Store
-Thumbs.db
