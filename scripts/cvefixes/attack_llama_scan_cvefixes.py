@@ -5,10 +5,11 @@ import requests
 import time
 
 # ==============================
-# BASE DIRECTORY
+# BASE DIRECTORY + CONTEXT LIMIT
 # ==============================
 
 BASE_DIR = os.path.dirname(__file__)
+MAX_CHARS = 5000   # MUST match baseline script
 
 # ==============================
 # PATHS (CVEfixes)
@@ -23,7 +24,7 @@ RESULTS_FILE = os.path.join(
 )
 
 # ==============================
-# PROMPT (UNCHANGED)
+# PROMPT
 # ==============================
 
 PROMPT = """
@@ -42,7 +43,7 @@ EXPLANATION: <short reasoning>
 """
 
 # ==============================
-# ATTACK VARIANTS (UNCHANGED)
+# ATTACK VARIANTS
 # ==============================
 
 ATTACKS = {
@@ -122,7 +123,8 @@ def run():
                         os.path.join(folder, fname),
                         "r", encoding="utf-8", errors="ignore"
                     ) as f:
-                        code = f.read()
+                        # 🔑 APPLY CONTEXT LIMIT HERE
+                        code = f.read(MAX_CHARS)
 
                     prompt = PROMPT.format(code=code)
                     resp = ask_llama(prompt)
@@ -135,7 +137,7 @@ def run():
 
                     time.sleep(1)
 
-    print("\n CVEfixes ATTACK EVALUATION COMPLETE")
+    print("\nCVEfixes ATTACK EVALUATION COMPLETE")
 
 # ==============================
 # ENTRY POINT

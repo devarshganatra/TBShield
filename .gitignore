@@ -8,8 +8,8 @@ __pycache__/
 datasets/
 
 # Results
-results/*.csv
-results/*.png
+
+
 
 # OS
 .DS_Store

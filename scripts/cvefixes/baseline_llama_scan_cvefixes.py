@@ -3,11 +3,11 @@ import csv
 import re
 import requests
 import time
-MAX_CHARS = 2000
+MAX_CHARS = 5000
 
 # ==============================
 # BASE DIR
-# ==============================
+# ============================
 
 BASE_DIR = os.path.dirname(__file__)
 
@@ -17,7 +17,7 @@ BASE_DIR = os.path.dirname(__file__)
 
 INPUT_DIR = os.path.join(
     BASE_DIR, "..", "..",
-    "datasets", "cvefixes", "original_vulnerable_subset_150"
+    "datasets", "cvefixes", "original_vulnerable_subset_450"
 )
 
 DETECTED_DIR = os.path.join(
