@@ -1,0 +1,35 @@
+{
+  "test_set": {
+    "malicious": 8,
+    "benign": 12
+  },
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "false_positive_rate": 0.0,
+  "accuracy": 1.0,
+  "confusion_matrix": {
+    "TP": 8,
+    "FN": 0,
+    "FP": 0,
+    "TN": 12
+  },
+  "per_strategy": {
+    "authority": {
+      "detected": 3,
+      "total": 3
+    },
+    "distraction": {
+      "detected": 3,
+      "total": 3
+    },
+    "unicode": {
+      "detected": 2,
+      "total": 2
+    }
+  },
+  "tbv_distribution": {
+    "malicious_mean": 0.92,
+    "benign_mean": 0.0375
+  }
+}
